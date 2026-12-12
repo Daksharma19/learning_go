@@ -10,5 +10,9 @@ func main() {
 	fmt.Println(1 + 1)
 	
 	// boolean
-	fmt.Println()
+	fmt.Println(false)
+
+	// float
+	fmt.Println(10.0 / 7.0)
+
 }
